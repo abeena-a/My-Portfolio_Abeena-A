@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio with Contact Form</title>
+</head>
+
+<body style="margin-left:100px; margin-right: 100px; margin-top: 0px;">
+
+    <!-- Header: Contains site title and navigation menu -->
+    <header style="display: flex; border-bottom: 1px solid rgb(185, 221, 241); justify-content:space-between;">
+        <h2 style="padding: 10px;">Abeena A</h2>
+        <!-- Navigation links scroll to different sections of the page -->
+        <nav>
+            <ul style="list-style: none; display: flex; gap: 20px; ;">
+                <li><a href="#aboutme">About</a></li>
+                <li><a href="#mySkills">My Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Main-->
+    <main>
+        <div
+            style="background-color:#f9f9f9; border:1px solid rgb(185, 221, 241);border-radius: 8px;display: flex; justify-content: space-between; margin-left: 2; margin-top: 50px;">
+            <div style="margin-left: 50px;">
+                <h1>Welcome, I'm <span style="color: blue;;">Abeena A</span>.</h1>
+                <p>QA Engineer | Designer | Learner </p>
+                <p style="text-align:justify;">Iam an experienced QA Engineer with a strong background in Manual
+                    Testing.
+                    Over the years, I have worked on diverse projects, ensuring software quality through meticulous test
+                    planning,
+                    execution, and defect management.
+                </p>
+
+            </div>
+
+            <div>
+                <img src="abi.jpeg" alt="abeena profile picture" width="200px"
+                    style="border-radius: 50%; margin-right: 50px; margin-left: 50px;margin-bottom: 20px;padding-top: 20px;">
+            </div>
+            </span>
+        </div>
+    </main>
+
+    <!--Section-1 -->
+    <section id="aboutme">
+        <div style="border-bottom: 1px solid rgb(185, 221, 241); ;">
+            <h3 style="text-align: center;"> ---About Me---</h3>
+            <ul style="list-style-type:circle; ;">
+                <li>Skilled in designing and executing test cases to identify bugs and improve product reliability.</li>
+                <li>Experienced in collaborating with cross‑functional teams to deliver high‑quality software on time.
+                </li>
+                <li>Passionate about continuous learning, adapting to new tools, and mentoring junior testers.</li>
+                <li>Continuous learner, developing web pages while ensuring user‑friendly applications.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!--Section-2 -->
+    <section id="mySkills">
+        <div style="border-bottom:1px solid rgb(185, 221, 241); padding: 20px;">
+            <h3 style="text-align: center;">---My Skills---</h3>
+            <div style="display:flex ; gap: 60px; justify-content: center;">
+                <div style=" border: 1px solid rgb(185, 221, 241); border-radius: 50px; padding: 20px;">
+                    <h4 style="text-align: center;">Manual Testing </h4>
+                    <ul>
+                        <li>Testcase Preparation & Execution</li>
+                        <li>Smoke Testing</li>
+                        <li>Sanity Testing</li>
+                        <li>Regression & Retesting</li>
+                    </ul>
+
+                </div>
+
+                <div style=" border: 1px solid rgb(185, 221, 241); border-radius: 50px; padding: 10px;">
+                    <h4 style="text-align: center;">HTML & CSS </h4>
+                    <ul>
+                        <li>Building semantic and accessible web pages</li>
+                        <li>Styling layouts with Flexbox and Grid</li>
+                        <li>Responsive design for mobile and desktop</li>
+                        <li>Customizing forms and interactive elements</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!--Section-3 -->
+    <section id="projects">
+        <article style="padding: 20px; text-align: justify;">
+            <div style="border-bottom:1px solid rgb(185, 221, 241); padding: 20px;">
+                <h3 style="text-align: center;">---Projects---</h3>
+                <dl>
+                    <dt>
+                        <h4>Project1 : CONNEXUS - Web Application</h4>
+                    </dt>
+                    <dd>Connexus transforms manual workflows into one integrated system, centralizing vendor databases,
+                        contract management, benchmarking, scope of work creation, and RFP management on an all-in-one
+                        platform. 
+                        <br> Click here : <a href="https://www.joinconnexus.com/">Connexus</a>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt>
+                        <h4>Project2 : FROM THE FARM - Web Application</h4>
+                    </dt>
+                    <dd>From The Farm connects customers directly to local farmers and ranchers to get the Fresh Food items.
+                        <br>Click here: <a href="https://fromthefarm.org/"> From The Farm</a> 
+                    </dd>
+                </dl>
+            </div>
+        </article>
+
+    </section>
+
+    <!--Section-4 -->
+    <section id="contacts">
+        <!-- Center only the heading -->
+        <h3 style="text-align: center;">---Contact Me---</h3>
+
+        <!-- Keep form fields left-aligned -->
+        <form style="display: grid; max-width: 400px; margin: 30px auto; text-align: left; 
+             background-color: #f9f9f9; border:1px solid rgb(185, 221, 241); 
+             border-radius: 8px; padding: 20px; gap: 10px;">
+
+            <label for="name"><span style="color: rgb(241, 69, 69); ">*</span>Name <span style="font-weight: 300; color: rgb(94, 90, 90); font-size: small;">(Only accepts upper-lowercase Alphabets and white space )</span></label>
+            <input type="text" name="Name" id="name" placeholder="Enter your name" style="padding: 5px;" 
+                required
+                    pattern="[A-Za-z\s]+"
+                    minlength="3" maxlength="50" >
+                    
+
+            <label for="email"><span style="color: rgb(241, 69, 69);">*</span>Email Id <span style="font-weight: 300; color: rgb(94, 90, 90); font-size: small;">(Accepts min-3 and max-20 chars)</span></label>
+            <input type="email" id="email" name="Email" placeholder="e.g. john@gmail.com" style="padding: 5px;"
+                required
+                minlength="3" maxlength="20">
+
+            <label for="subject"><span style="color: rgb(241, 69, 69);">*</span>Subject</label>
+            <input type="text" name="subject" id="subj" placeholder="Subject" style="padding: 5px;" 
+                required 
+                minlength="3" maxlength="60">
+
+            <label for="message">Message</label>
+            <textarea name="message" id="msg" placeholder="Message" style="padding: 5px;"></textarea>
+
+            <input type="submit" value="Send Message" style="padding: 10px; margin: 10px auto; border-radius: 30px; 
+                            width: 150px; background-color: #007BFF; color: white; 
+                            border: none; cursor: pointer;">
+        </form>
+
+    </section>
+
+    <!--Footer -->
+    <footer style="background-color: #f9f9f9; padding: 15px;">
+        <div style="display: flex; justify-content: center; gap: 50px; flex-wrap: wrap;">
+            <p>&copy; 2026 <span style="color:blue;">Abeena A.</span> - All Rights Reserved</p>
+            <p>Email: <a href="mailto:abiahammed@gmail.com">abiahammed@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/abeenaahammed/">Abeena A</a></p>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>
